@@ -1,17 +1,18 @@
 The official servers only provide an archive of the latest Hearthstone build. Sadly this build isn't of much interest to us, because the project's server targets one specific version: v1.3 (**build 6898**).  
 Within this post I'll explain how to retrieve an older version of the client.
 
-People within the HearthSim community have collected and indexed a lot of HearthStone client builds. This index is made available at https://hearthstone-patch-data.s3.amazonaws.com/index.html. The index will look nonsensical at first, but bear with me.
+People within the HearthSim community have collected and indexed a lot of HearthStone client builds.  
+There is the [HearthSim community index], or the [Topher mirror]. The information you get to see will look nonsensical at first, but bear with me.
 
 Each client build is uniquely identified with a build number, like 6898. There is also a corresponding human-friendly version identifier for each build number, e.g. v1.3, which is actually only used in blog posts and the bnet launcher.  
-This build number mapping is difficult to remember so keep [the linked table](https://github.com/HearthSim/extract-scripts/blob/74e03b801131df05478a1454133c49d7b9a9b186/commit.sh#L13-L104) close at hand while you're reading this post.
+This build number mapping is difficult to remember so keep [this table](https://github.com/HearthSim/extract-scripts/blob/74e03b801131df05478a1454133c49d7b9a9b186/commit.sh#L13-L104) close at hand while you're reading this post.
 
 Let's download the HearthStone client at the before-mentioned **build 6898**. This will require us to download several! archive files containing the data we want. These archives use a special compression format called MPQ.  
 To open/handle MPQ files you need a compatible reader, similar to a zip program. I used MPQEditor, download here: http://zezula.net/en/mpq/download.html#StormLib.  
 More information about this archive format can also be found on that website.
 
-Browse to the index site, located at https://hearthstone-patch-data.s3.amazonaws.com/index.html.  
-That page contains a bunch of 'DDDD.direct/' folders. Each of these folders contains a 'base build' of the client and incremental patch archives. DDDD is a placeholder for a numeric build number.  
+Browse to one of the index sites: [HearthSim community index] or the [Topher mirror].  
+Both sites contains a bunch of 'DDDD.direct/' folders. Each of these folders contains a 'base build' of the client and incremental patch archives. DDDD is a placeholder for a numeric build number.  
 The game data archives, which we'll need, end with `.MPQ`.
 
 The 'base build' can be recognized by the word `base` within it's name, there should be one for each language.  
@@ -63,3 +64,6 @@ button in the ribbon-menu. Choose a destination for these files and click 'ok' t
 ![Extract archive files](https://image.ibb.co/kBZiid/MPQ_final.png)
 
 The extracted files are the entire client at the target build version, congratulations!
+
+[HearthSim community index]: https://hearthstone-patch-data.s3.amazonaws.com/index.html
+[Topher mirror]: https://topher.pw/hspatch/
